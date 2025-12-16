@@ -15,7 +15,7 @@ app.add_middleware(
 
 
 
-MISTRAL_API_KEY = "nl2oHSlc21tonz9KKwZ2aBwfhmoInqVK"
+MISTRAL_API_KEY = ""
 
 client = Mistral(api_key=MISTRAL_API_KEY)
 
